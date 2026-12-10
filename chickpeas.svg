@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title description">
+  <title id="title">Chickpeas</title>
+  <desc id="description">A bowl of chickpeas on a rustic wooden surface</desc>
+  <rect width="600" height="400" fill="#c7a56a"/>
+  <path d="M0 78C150 38 320 112 600 55V0H0Z" fill="#e7d1a5" opacity=".45"/>
+  <ellipse cx="300" cy="320" rx="225" ry="42" fill="#8a6538" opacity=".28"/>
+  <ellipse cx="300" cy="235" rx="205" ry="118" fill="#72502d"/>
+  <ellipse cx="300" cy="205" rx="205" ry="118" fill="#4f3723"/>
+  <ellipse cx="300" cy="205" rx="184" ry="99" fill="#e8b864"/>
+  <g fill="#d8a653" stroke="#b57d32" stroke-width="3">
+    <ellipse cx="214" cy="165" rx="32" ry="27"/>
+    <ellipse cx="267" cy="145" rx="34" ry="29"/>
+    <ellipse cx="327" cy="157" rx="33" ry="28"/>
+    <ellipse cx="385" cy="173" rx="34" ry="29"/>
+    <ellipse cx="178" cy="214" rx="34" ry="29"/>
+    <ellipse cx="238" cy="202" rx="33" ry="28"/>
+    <ellipse cx="301" cy="203" rx="36" ry="30"/>
+    <ellipse cx="363" cy="215" rx="34" ry="29"/>
+    <ellipse cx="422" cy="222" rx="32" ry="27"/>
+    <ellipse cx="209" cy="258" rx="34" ry="29"/>
+    <ellipse cx="274" cy="253" rx="34" ry="29"/>
+    <ellipse cx="337" cy="263" rx="36" ry="30"/>
+    <ellipse cx="396" cy="262" rx="32" ry="27"/>
+  </g>
+  <g fill="#f1cf86" opacity=".7">
+    <ellipse cx="205" cy="155" rx="8" ry="6"/>
+    <ellipse cx="258" cy="136" rx="8" ry="6"/>
+    <ellipse cx="318" cy="148" rx="8" ry="6"/>
+    <ellipse cx="376" cy="164" rx="8" ry="6"/>
+  </g>
+  <path d="M99 300c91 52 309 63 402-2" fill="none" stroke="#8d6941" stroke-width="9"/>
+</svg>

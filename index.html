@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AgriMarket connects Ethiopian farmers with customers for fresh, affordable agricultural products.">
+    <title>AgriMarket - Agriculture Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="logo" href="#home" aria-label="AgriMarket home">AgriMarket</a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span class="sr-only">Toggle menu</span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" data-i18n="home">Home</a></li>
+                <li><a href="#products" data-i18n="products">Products</a></li>
+                <li><a href="#about" data-i18n="about">About</a></li>
+                <li><a href="#contact" data-i18n="contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="language-control">
+                    <span class="language-icon" aria-hidden="true">🌐</span>
+                    <label class="sr-only" for="languageSelect" data-i18n="languageLabel">Language</label>
+                    <select id="languageSelect">
+                        <option value="en">English</option>
+                        <option value="am">Amharic</option>
+                        <option value="om">Afaan Oromoo</option>
+                    </select>
+                </div>
+
+                <button id="themeToggle" type="button" aria-label="Color theme" aria-pressed="false">
+                    <span class="theme-icon" id="themeIcon" aria-hidden="true">☾</span>
+                    <span id="themeLabel">Dark Mode</span>
+                </button>
+
+                <button id="cartBtn" type="button" aria-haspopup="dialog">
+                    <span data-i18n="cart">Cart</span>
+                    (<span id="cartCount">0</span>)
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="hero-copy">
+                    <span class="hero-label"><span class="hero-label-dot"></span><span data-i18n="heroLabel">From local farms to your table</span></span>
+                    <h1 data-i18n="heroTitle">Fresh Products From Farmers to You</h1>
+                    <p data-i18n="heroText">Buy fresh agricultural products directly from local farmers at affordable prices.</p>
+                    <div class="hero-actions">
+                        <a class="shop-btn" href="#products" data-i18n="explore">Explore Products</a>
+                        <a class="hero-secondary-link" href="#about" data-i18n="about">About</a>
+                    </div>
+                    <div class="hero-highlights">
+                        <span><span class="hero-check" aria-hidden="true">✓</span><span data-i18n="feature1">Supporting Farmers</span></span>
+                        <span><span class="hero-check" aria-hidden="true">✓</span><span data-i18n="feature3">Fresh Products</span></span>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-frame">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1100" alt="Green farmland stretching toward the horizon">
+                        <span class="hero-image-badge"><span class="hero-label-dot"></span><span data-i18n="heroLabel">From local farms to your table</span></span>
+                        <div class="hero-image-caption">
+                            <span class="hero-caption-mark" aria-hidden="true">✦</span>
+                            <span data-i18n="feature3">Fresh Products</span>
+                        </div>
+                    </div>
+                    <span class="hero-visual-orbit" aria-hidden="true"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="search-section" aria-label="Find products">
+            <label class="sr-only" for="searchInput">Search products</label>
+            <input type="search" id="searchInput" placeholder="Search agricultural products..." autocomplete="off">
+
+            <label class="sr-only" for="categoryFilter">Filter by category</label>
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="vegetables">Vegetables</option>
+                <option value="fruits">Fruits</option>
+                <option value="grains">Grains</option>
+                <option value="pulses">Pulses</option>
+                <option value="oilseeds">Oilseeds</option>
+                <option value="coffee">Coffee</option>
+            </select>
+        </section>
+
+        <section id="products" class="products-section">
+            <div class="products-heading">
+                <div>
+                    <span class="section-label" data-i18n="heroLabel">From local farms to your table</span>
+                    <h2 data-i18n="productTitle">Our Agricultural Products</h2>
+                </div>
+                <p data-i18n="heroText">Buy fresh agricultural products directly from local farmers at affordable prices.</p>
+            </div>
+            <p class="empty-state" id="emptyState" hidden>No products match your search.</p>
+
+            <div class="product-container" id="productContainer">
+                <article class="product-card" data-category="vegetables" data-price="80">
+                    <img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=700" alt="Fresh tomatoes" loading="lazy">
+                    <h3>Fresh Tomatoes</h3>
+                    <p data-category-label>Category: Vegetables</p>
+                    <p data-price-label>Price: 80 ETB / kg</p>
+                    <button class="add-to-cart" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-category="vegetables" data-price="60">
+                    <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=500" alt="Fresh potatoes">
+                    <h3>Fresh Potatoes</h3>
+                    <p data-category-label>Category: Vegetables</p>
+                    <p data-price-label>Price: 60 ETB / kg</p>
+                    <button class="add-to-cart" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-category="vegetables" data-price="70">
+                    <img src="https://images.unsplash.com/photo-1568584711075-3d021a7c3ca3?w=500" alt="Red onions">
+                    <h3>Red Onions</h3>
+                    <p data-category-label>Category: Vegetables</p>
+                    <p data-price-label>Price: 70 ETB / kg</p>
+                    <button class="add-to-cart" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-category="vegetables" data-price="45">
+                    <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500" alt="Fresh cabbage">
+                    <h3>Cabbage</h3>
+                    <p data-category-label>Category: Vegetables</p>
+                    <p data-price-label>Price: 45 ETB / kg</p>
+                    <button class="add-to-cart" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-category="fruits" data-price="100">
+                    <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=500" alt="Fresh bananas">
+                    <h3>Bananas</h3>
+                    <p data-category-label>Category: Fruits</p>
+                    <p data-price-label>Price: 100 ETB / kg</p>
+                    <button class="add-to-cart" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-category="fruits" data-price="180">
+                    <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=500" alt="Fresh apples">
+                    <h3>Apples</h3>
+                    <p data-category-label>Category: Fruits</p>
+                    <p data-price-label>Price: 180 ETB / kg</p>
+                    <button class="add-to-cart" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-category="fruits" data-price="120">
+                    <img src="https://images.unsplash.com/photo-1547514701-42782101795e?w=500" alt="Fresh oranges">
+                    <h3>Oranges</h3>
+                    <p data-category-label>Category: Fruits</p>
+                    <p data-price-label>Price: 120 ETB / kg</p>
+                    <button class="add-to-cart" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-category="fruits" data-price="150">
+                    <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=500" alt="Fresh mangoes">
+                    <h3>Mangoes</h3>
+                    <p data-category-label>Category: Fruits</p>
+                    <p data-price-label>Price: 150 ETB / kg</p>
+                    <button class="add-to-cart" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-category="grains" data-price="120">
+                    <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=500" alt="Wheat grains">
+                    <h3>Wheat</h3>
+                    <p data-category-label>Category: Grains</p>
+                    <p data-price-label>Price: 120 ETB / kg</p>
+                    <button class="add-to-cart" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-category="grains" data-price="90">
+                    <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?w=500" alt="Maize grains">
+                    <h3>Maize</h3>
+                    <p data-category-label>Category: Grains</p>
+                    <p data-price-label>Price: 90 ETB / kg</p>
+                    <button class="add-to-cart" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-category="grains" data-price="180">
+                    <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=500" alt="Teff grains">
+                    <h3>Teff</h3>
+                    <p data-category-label>Category: Grains</p>
+                    <p data-price-label>Price: 180 ETB / kg</p>
+                    <button class="add-to-cart" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-category="pulses" data-price="140">
+                    <img src="https://images.unsplash.com/photo-1515543904379-3d757afe72e4?w=500" alt="Red beans">
+                    <h3>Red Beans</h3>
+                    <p data-category-label>Category: Pulses</p>
+                    <p data-price-label>Price: 140 ETB / kg</p>
+                    <button class="add-to-cart" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-category="pulses" data-price="160">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Ordinary_chickpeas_in_a_ceramic_bowl.jpg" alt="Chickpeas in a ceramic bowl">
+                    <h3>Chickpeas</h3>
+                    <p data-category-label>Category: Pulses</p>
+                    <p data-price-label>Price: 160 ETB / kg</p>
+                    <button class="add-to-cart" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-category="oilseeds" data-price="220">
+                    <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=500" alt="Sesame seeds">
+                    <h3>Sesame Seeds</h3>
+                    <p data-category-label>Category: Oilseeds</p>
+                    <p data-price-label>Price: 220 ETB / kg</p>
+                    <button class="add-to-cart" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-category="oilseeds" data-price="190">
+                    <img src="https://images.unsplash.com/photo-1509358271058-acd22cc93898?w=500" alt="Niger seeds">
+                    <h3>Niger Seeds (Nug)</h3>
+                    <p data-category-label>Category: Oilseeds</p>
+                    <p data-price-label>Price: 190 ETB / kg</p>
+                    <button class="add-to-cart" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-category="coffee" data-price="350">
+                    <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?w=500" alt="Ethiopian coffee beans">
+                    <h3>Ethiopian Coffee</h3>
+                    <p data-category-label>Category: Coffee</p>
+                    <p data-price-label>Price: 350 ETB / kg</p>
+                    <button class="add-to-cart" type="button">Add to Cart</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="about-card">
+                <span class="section-label" data-i18n="aboutLabel">OUR MISSION</span>
+                <h2 data-i18n="aboutTitle">Connecting Farmers and Customers</h2>
+                <p data-i18n="aboutText">AgriMarket is an agriculture marketplace designed to connect Ethiopian farmers directly with customers. Our platform helps farmers reach more buyers and makes fresh produce easier to access.</p>
+                <div class="about-features">
+                    <div class="about-feature"><h3 aria-hidden="true">🌱</h3><p data-i18n="feature1">Supporting Farmers</p></div>
+                    <div class="about-feature"><h3 aria-hidden="true">🛒</h3><p data-i18n="feature2">Easy Shopping</p></div>
+                    <div class="about-feature"><h3 aria-hidden="true">🌾</h3><p data-i18n="feature3">Fresh Products</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="contact-content">
+                <span class="section-label" data-i18n="contactLabel">GET IN TOUCH</span>
+                <h2 data-i18n="contactTitle">Contact AgriMarket</h2>
+                <p data-i18n="contactText">Have questions about agricultural products or selling through our marketplace? Contact us.</p>
+                <div class="contact-cards">
+                    <article class="contact-card">
+                        <span class="contact-icon" aria-hidden="true">✉</span>
+                        <h3 data-i18n="emailLabel">Email</h3>
+                        <a href="mailto:agrimarket@example.com">agrimarket@example.com</a>
+                    </article>
+                    <article class="contact-card">
+                        <span class="contact-icon" aria-hidden="true">☎</span>
+                        <h3 data-i18n="phoneLabel">Phone</h3>
+                        <a href="tel:+251900000000">+251 900 000 000</a>
+                    </article>
+                    <article class="contact-card">
+                        <span class="contact-icon" aria-hidden="true">⌖</span>
+                        <h3 data-i18n="locationLabel">Location</h3>
+                        <p>Ethiopia</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <a class="footer-brand" href="#home">AgriMarket</a>
+            <p data-i18n="footer">&copy; 2026 AgriMarket. Agriculture Production Marketplace System.</p>
+        </div>
+    </footer>
+
+    <div class="cart-overlay" id="cartOverlay" hidden>
+        <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+            <div class="cart-header">
+                <h2 id="cartTitle" data-i18n="cartTitle">Your Cart</h2>
+                <button class="cart-close" id="cartClose" type="button" aria-label="Close cart">&times;</button>
+            </div>
+            <div id="cartItems" class="cart-items"></div>
+            <div class="cart-footer">
+                <strong><span data-i18n="total">Total</span>: <span id="cartTotal">0 ETB</span></strong>
+                <button id="clearCart" type="button" data-i18n="clearCart">Clear Cart</button>
+            </div>
+        </aside>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+</body>
+</html>
